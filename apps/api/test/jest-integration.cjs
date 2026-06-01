@@ -53,6 +53,14 @@ module.exports = {
       __dirname,
       '../../../libs/integrations/inpost/src/$1',
     ),
+    '^@openlinker/integrations-woocommerce$': path.resolve(
+      __dirname,
+      '../../../libs/integrations/woocommerce/src/index.ts',
+    ),
+    '^@openlinker/integrations-woocommerce/(.*)$': path.resolve(
+      __dirname,
+      '../../../libs/integrations/woocommerce/src/$1',
+    ),
     '^@openlinker/test-kit$': path.resolve(__dirname, '../../../libs/test-kit/src/index.ts'),
     '^@openlinker/test-kit/(.*)$': path.resolve(__dirname, '../../../libs/test-kit/src/$1'),
   },
